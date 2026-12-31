@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "La tour du chipeur",
+  "short_name": "La tour",
+  "description": "Grimpe à la tour avec le panda, Agathe, le lapin ou le renard, et reprends le panier du goûter au raton laveur.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#3b7d3a",
+  "theme_color": "#3b7d3a",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-pleine-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
